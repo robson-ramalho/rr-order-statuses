@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: RR Order Statuses 1.0.0\n"
+"Project-Id-Version: RR Order Statuses 1.0.1\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "X-Domain: rr-order-statuses\n"
 
@@ -22,6 +22,10 @@ msgstr ""
 
 #, php-format
 msgid "The slug \"%s\" is already in use and was skipped."
+msgstr ""
+
+#, php-format
+msgid "Type a slug for \"%s\" using only letters a-z, numbers and hyphens."
 msgstr ""
 
 #, php-format
