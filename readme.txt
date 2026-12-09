@@ -2,9 +2,9 @@
 Contributors: robsonramalho
 Tags: woocommerce, order status, custom order status, orders
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -64,10 +64,21 @@ Deleting the plugin removes its settings. Orders keep the status stored in the d
 
 == Changelog ==
 
+= 1.0.1 =
+* Tested with WordPress 7.2 and WooCommerce 11.4.
+* Fix: in the legacy WooCommerce > Reports screens, statuses marked as paid were also added to refund queries, so refund totals could be wrong. They are now added only to paid order queries.
+* Fix: a status name made only of non-Latin characters no longer creates an invalid slug. You are asked to type a slug instead.
+* Hardening: the settings screen and the first-run import ignore malformed data instead of showing PHP warnings or errors.
+* Added the "WC requires at least" and "WC tested up to" headers.
+* Plugin URI now points to the plugin page on WordPress.org.
+
 = 1.0.0 =
 * First release.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Compatibility update for WordPress 7.2 and WooCommerce 11.4, with a fix for refund totals in legacy reports. No changes to your statuses.
 
 = 1.0.0 =
 First release.
